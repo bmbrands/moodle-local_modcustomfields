@@ -26,6 +26,6 @@ defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'local_modcustomfields';
 $plugin->release = '7';
-$plugin->version = 2024070300;
+$plugin->version = 2025101600;
 $plugin->requires = 2019052000; // Requires Moodle 3.7.
 $plugin->maturity = MATURITY_STABLE;
