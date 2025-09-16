@@ -221,7 +221,7 @@ class mod_handler extends \core_customfield\handler {
 
         foreach ($records as $d) {
             $field = $d->get_field();
-            if ($field->get('shortname') === $data['shortname'] && $field->get('type') === $data['type']) {
+            if ($field->get('shortname') === $data['shortname'] && $field->get('type') === $data['type'] && $data['value'] !== null) {
                 if (!$d->get('id') || $override) {
                     $d->set($d->datafield(), $data['value']);
                     $d->set('value', $data['value']);
